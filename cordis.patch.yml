@@ -1,0 +1,4 @@
+- insert:
+    - id: book-recommendations
+      name: '@local/book-recommendations'
+      config: {}
